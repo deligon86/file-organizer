@@ -1,0 +1,1 @@
+{"Images": [".jpg", ".jpeg", ".png", ".gif", ".webp"], "Documents": [".pdf", ".doc", ".docx", ".txt", ".csv", ".xlsx"], "Videos": [".mp4", ".mkv", ".mov", ".avi", ".avi", ".mkv"], "Audio": [".mp3", ".wav", ".acc", ".ogg", ".m4a"], "Applications": [".exe", ".deb", ".rpm", ".dmg", ".apk"], "Others": []}
